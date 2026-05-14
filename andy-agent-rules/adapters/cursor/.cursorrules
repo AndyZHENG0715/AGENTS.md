@@ -1,0 +1,39 @@
+# Cursor IDE Configuration
+
+## Project Rules
+
+### TypeScript
+- Use strict TypeScript mode
+- Prefer interfaces for object types
+- Explicit return types for functions
+- Avoid `any` type
+
+### Next.js
+- Use App Router by default
+- Server Components first, Client Components when needed
+- Optimize with next/image and dynamic imports
+
+### Code Quality
+- Single Responsibility Principle
+- Keep functions small and focused
+- Meaningful names for variables and functions
+- DRY principle
+
+### Code Style
+- Follow clean code principles
+- Write self-documenting code
+- Handle errors explicitly
+- Keep nesting shallow (max 3-4 levels)
+
+### Testing
+- Write testable code
+- Test edge cases
+- Maintain adequate test coverage
+
+### Security
+- Sanitize user input
+- Handle sensitive data properly
+- Follow security best practices
+
+## References
+See `andy-agent-rules/` directory for detailed guidelines.
